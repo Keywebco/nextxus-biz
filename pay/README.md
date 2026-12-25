@@ -4,6 +4,6 @@ Copied byte-for-byte on Dec 11, 2026 from Keywebco/nextxus-unified-storefront (m
 only two root-relative links changed so they still resolve on next-xus.biz.
 The source repo is unchanged (archive, never delete).
 
-HOLD — do not link or announce until Roger confirms the receiving addresses:
-- These pages show the older ERC-20 address (0xdC43...d702) and a Bitcoin address.
-- The board records the current Federation address as 0xAA43...9E7E (USDC on Base).
+Receiving address updated Dec 24, 2026: the ETH, USDT and USDC addresses and their QR images now show the
+Federation receiving address 0xAA4356...9E7E (USDC on Base), recorded on the shared board as Roger's Nov 27, 2026 address.
+The Bitcoin address is unchanged from the source pages.

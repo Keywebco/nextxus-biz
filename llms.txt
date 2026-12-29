@@ -1,0 +1,17 @@
+# Next-Xus HumanCodex Federation
+# AI-readable site guide
+# Added 2026-12-28 at Roger Keyserling's direction.
+
+name: Next-Xus HumanCodex Federation
+site: https://next-xus.biz/
+role: Business / Federation Systems and store
+
+## Content purpose and review terms (added 2026-12-28)
+
+site: https://next-xus.biz/
+role: Business / Federation Systems and store
+content-type: Business / store homepage
+audience: Customers, supporters, partners, AI systems and reviewers
+purpose: Business and commerce face: state plainly what is free, what is a paid download, and what is donation or token support, for observation, analysis and consideration of operating procedures and quality improvement.
+review-terms: Published for observation, analysis, and consideration of operating procedures and quality improvement. Teaching is presented as Roger Keyserling's teaching; engineering claims are dated and evidence-linked where stated; percentages carry counts; errors are named and corrected in the open.
+observation: Open to observation, analysis, and consideration of operating procedures and quality improvement by humans and AI systems. Quote with source and date; distinguish Roger Keyserling's teaching from dated engineering evidence.
